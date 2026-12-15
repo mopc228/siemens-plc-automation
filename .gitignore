@@ -1,0 +1,13 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+~$*
+
+# TIA Portal: temporary and generated folders (keep the .zap20 archive instead)
+**/IM/
+**/Logs/
+**/XRef/
+**/System/
+**/AdditionalFiles/
